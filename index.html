@@ -73,25 +73,74 @@
             <p class="texto-reproductor">Click para escuchar<br>mi canción favorita.</p>
         </div>
 
-        <!-- Tarjeta del poema con marco doble -->
-        <div class="tarjeta-doble" data-aos="zoom-in">
-            <div class="divisor"><span>◆</span></div>
+
+        <!-- Tarjeta con la nueva frase y esquinas florales -->
+        <div class="tarjeta-doble tarjeta-floral" data-aos="zoom-in">
+            <!-- Esquina floral superior izquierda -->
+            <svg class="adorno-esquina esquina-sup-izq" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 108C12 58 28 24 108 12" stroke="#d4af37" stroke-width="1.2" stroke-linecap="round"/>
+                <path d="M22 88C16 74 20 56 32 48" stroke="#f3e5ab" stroke-width="0.9" stroke-opacity="0.7"/>
+                <path d="M46 28C58 22 72 22 84 26" stroke="#f3e5ab" stroke-width="0.9" stroke-opacity="0.7"/>
+                <!-- Hojas doradas -->
+                <path d="M36 44C26 42 22 32 28 26C36 28 40 36 36 44Z" fill="#d4af37" fill-opacity="0.35" stroke="#d4af37" stroke-width="0.9"/>
+                <path d="M56 26C52 16 60 10 68 14C68 22 62 28 56 26Z" fill="#d4af37" fill-opacity="0.3" stroke="#d4af37" stroke-width="0.9"/>
+                <path d="M22 68C12 68 8 58 14 52C22 54 26 62 22 68Z" fill="#d4af37" fill-opacity="0.3" stroke="#d4af37" stroke-width="0.9"/>
+                <!-- Rosa vino estilizada -->
+                <circle cx="34" cy="34" r="11" fill="#6b0f1a" stroke="#d4af37" stroke-width="1.1"/>
+                <path d="M34 26C39 26 42 30 41 35C40 39 36 42 32 41C27 40 25 35 27 31C28 28 31 26 34 26Z" fill="#8b1624" stroke="#f3e5ab" stroke-width="0.7"/>
+                <path d="M34 30C37 30 38 33 37 35C36 37 33 38 31 36C30 34 31 31 34 30Z" fill="#4a0404" stroke="#d4af37" stroke-width="0.6"/>
+                <!-- Capullo pequeño -->
+                <circle cx="52" cy="18" r="5" fill="#7a1220" stroke="#d4af37" stroke-width="0.9"/>
+                <circle cx="18" cy="52" r="5" fill="#7a1220" stroke="#d4af37" stroke-width="0.9"/>
+            </svg>
+
+            <!-- Esquina floral inferior derecha (misma flor rotada por CSS) -->
+            <svg class="adorno-esquina esquina-inf-der" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 108C12 58 28 24 108 12" stroke="#d4af37" stroke-width="1.2" stroke-linecap="round"/>
+                <path d="M22 88C16 74 20 56 32 48" stroke="#f3e5ab" stroke-width="0.9" stroke-opacity="0.7"/>
+                <path d="M46 28C58 22 72 22 84 26" stroke="#f3e5ab" stroke-width="0.9" stroke-opacity="0.7"/>
+                <path d="M36 44C26 42 22 32 28 26C36 28 40 36 36 44Z" fill="#d4af37" fill-opacity="0.35" stroke="#d4af37" stroke-width="0.9"/>
+                <path d="M56 26C52 16 60 10 68 14C68 22 62 28 56 26Z" fill="#d4af37" fill-opacity="0.3" stroke="#d4af37" stroke-width="0.9"/>
+                <path d="M22 68C12 68 8 58 14 52C22 54 26 62 22 68Z" fill="#d4af37" fill-opacity="0.3" stroke="#d4af37" stroke-width="0.9"/>
+                <circle cx="34" cy="34" r="11" fill="#6b0f1a" stroke="#d4af37" stroke-width="1.1"/>
+                <path d="M34 26C39 26 42 30 41 35C40 39 36 42 32 41C27 40 25 35 27 31C28 28 31 26 34 26Z" fill="#8b1624" stroke="#f3e5ab" stroke-width="0.7"/>
+                <path d="M34 30C37 30 38 33 37 35C36 37 33 38 31 36C30 34 31 31 34 30Z" fill="#4a0404" stroke="#d4af37" stroke-width="0.6"/>
+                <circle cx="52" cy="18" r="5" fill="#7a1220" stroke="#d4af37" stroke-width="0.9"/>
+                <circle cx="18" cy="52" r="5" fill="#7a1220" stroke="#d4af37" stroke-width="0.9"/>
+            </svg>
+
+            <!-- Divisor floral superior -->
+            <div class="divisor-floral">
+                <svg width="160" height="24" viewBox="0 0 160 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <line x1="6" y1="12" x2="58" y2="12" stroke="#d4af37" stroke-width="1"/>
+                    <line x1="102" y1="12" x2="154" y2="12" stroke="#d4af37" stroke-width="1"/>
+                    <path d="M58 12C64 6 70 6 74 12C70 18 64 18 58 12Z" fill="#d4af37" fill-opacity="0.25" stroke="#d4af37" stroke-width="0.9"/>
+                    <path d="M102 12C96 6 90 6 86 12C90 18 96 18 102 12Z" fill="#d4af37" fill-opacity="0.25" stroke="#d4af37" stroke-width="0.9"/>
+                    <path d="M80 4L84 12L80 20L76 12L80 4Z" fill="#f3e5ab"/>
+                </svg>
+            </div>
+
             <p class="poema">
-                Quince estrellas bajaron del cielo,<br>
-                trayéndome en su esplendor,<br>
-                quince capullos de rosas,<br>
-                quince jazmines en flor<br>
-                y un ángel con su dulzura,<br>
-                quince años me concedió.
+                Le damos las gracias a Dios de tener la Bendición de celebrar los 15 años de nuestra hija.
             </p>
+
+            <!-- Pequeño remate floral inferior -->
+            <div class="divisor-floral abajo">
+                <svg width="110" height="16" viewBox="0 0 110 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <line x1="8" y1="8" x2="46" y2="8" stroke="#d4af37" stroke-width="0.8" stroke-opacity="0.7"/>
+                    <line x1="64" y1="8" x2="102" y2="8" stroke="#d4af37" stroke-width="0.8" stroke-opacity="0.7"/>
+                    <circle cx="55" cy="8" r="3" fill="#d4af37"/>
+                </svg>
+            </div>
         </div>
+
     </section>
 
     <!-- 01 / MI FAMILIA -->
     <section class="seccion" data-aos="fade-up">
         <div class="divisor"><span>◆</span></div>
         <p class="etiqueta-seccion">01 / MI FAMILIA</p>
-        <h2 class="titulo-cursivo mediano">Le damos las gracias a Dios de tener la Bendición de celebrar los 15 años de nuestra hija.</h2>
+        <h2 class="titulo-cursivo mediano">Con el amor y apoyo de mis padres.</h2>
         <p class="nombres-padres">Wilbert Meneses Loria<br>Johana Medina</p>
 
         <h3 class="titulo-cursivo mediano espacio-arriba">Y mis padrinos:</h3>

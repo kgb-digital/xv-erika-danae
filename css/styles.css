@@ -377,3 +377,60 @@ body {
     font-size: 1.2rem;
     cursor: pointer;
 }
+
+/* ==========================================
+   DECORACIÓN FLORAL PARA TARJETAS Y DIVISORES
+   ========================================== */
+
+.tarjeta-floral {
+    position: relative;   /* Necesario para posicionar las esquinas dentro */
+    overflow: hidden;     /* Mantiene las flores dentro del borde redondeado */
+    padding: 40px 26px;   /* Un poco más de aire para que el texto no toque las rosas */
+}
+
+.tarjeta-floral .poema {
+    position: relative;
+    z-index: 2;           /* Asegura que el texto siempre quede encima */
+    padding: 0 6px;
+}
+
+.adorno-esquina {
+    position: absolute;
+    width: 78px;
+    height: 78px;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.92;
+}
+
+.esquina-sup-izq {
+    top: 2px;
+    left: 2px;
+}
+
+.esquina-inf-der {
+    bottom: 2px;
+    right: 2px;
+    transform: rotate(180deg); /* Voltea la flor para la esquina opuesta */
+}
+
+.divisor-floral {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 2;
+}
+
+.divisor-floral.abajo {
+    margin-bottom: 0;
+    margin-top: 18px;
+}
+
+/* Mejora sutil para todos los divisores .divisor de la página */
+.divisor::before,
+.divisor::after {
+    background: linear-gradient(90deg, transparent, var(--dorado), transparent);
+    height: 1.2px;
+    width: 75px;
+}
