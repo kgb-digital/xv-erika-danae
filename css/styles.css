@@ -434,3 +434,50 @@ body {
     height: 1.2px;
     width: 75px;
 }
+
+/* ==========================================
+   MARCO GLOBAL DORADO + ROSAS EN TODA LA PÁGINA
+   ========================================== */
+
+.marco-pagina {
+    position: relative;
+    border-left: 1px solid rgba(212, 175, 55, 0.55);
+    border-right: 1px solid rgba(212, 175, 55, 0.55);
+    box-shadow:
+            inset 0 0 0 6px rgba(43, 2, 2, 0.9),
+            inset 0 0 0 7px rgba(243, 229, 171, 0.25),
+            0 0 40px rgba(0, 0, 0, 0.55);
+    padding: 28px 24px 72px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    border-radius: 16px;
+}
+
+.esquina-marco {
+    position: absolute;
+    width: 68px;
+    height: 68px;
+    pointer-events: none;
+    z-index: 2;
+}
+.em-sup-izq { top: 6px; left: 6px; }
+.em-sup-der { top: 6px; right: 6px; transform: scaleX(-1); }
+.em-inf-izq { bottom: 6px; left: 6px; transform: scaleY(-1); }
+.em-inf-der { bottom: 6px; right: 6px; transform: scale(-1, -1); }
+
+.guirnalda-rosa {
+    display: flex;
+    justify-content: center;
+    margin: 4px 0 18px;
+}
+
+/* Mejora del marco de todas las tarjetas (.tarjeta-doble) */
+.tarjeta-doble {
+    border: 1.5px solid #d4af37;
+    outline: 1px solid rgba(243, 229, 171, 0.45);
+    outline-offset: -7px;
+    box-shadow:
+            0 12px 30px rgba(0, 0, 0, 0.45),
+            inset 0 0 24px rgba(212, 175, 55, 0.08);
+    background: linear-gradient(160deg, rgba(74, 10, 10, 0.9) 0%, rgba(43, 2, 2, 0.95) 100%);
+}

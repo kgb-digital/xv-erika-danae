@@ -55,7 +55,46 @@
 <button id="btnMusica" class="btn-musica oculto" aria-label="Pausar o reproducir música">♫</button>
 
 <!-- CONTENIDO PRINCIPAL DE LA INVITACIÓN -->
-<main class="contenedor">
+<main class="contenedor marco-pagina">
+    <!-- Esquinas ornamentales del marco de toda la página -->
+    <svg class="esquina-marco em-sup-izq" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M8 92V22C8 14 14 8 22 8H92" stroke="url(#oroMarco)" stroke-width="2"/>
+        <path d="M16 80V26C16 20 20 16 26 16H80" stroke="url(#oroMarco)" stroke-width="1" stroke-opacity="0.7"/>
+        <circle cx="26" cy="26" r="4" fill="#d4af37"/>
+        <path d="M36 20C32 10 42 4 50 10C44 16 40 20 36 20Z" fill="#d4af37" fill-opacity="0.5"/>
+        <path d="M20 36C10 32 4 42 10 50C16 44 20 40 20 36Z" fill="#d4af37" fill-opacity="0.5"/>
+        <circle cx="28" cy="28" r="10" fill="#6b0f1a" stroke="#f3e5ab" stroke-width="0.8"/>
+        <path d="M28 21C32 21 35 24 34 28C33 32 29 34 26 33C22 32 21 28 23 24C24 22 26 21 28 21Z" fill="#9e1b2c" stroke="#d4af37" stroke-width="0.6"/>
+        <circle cx="28" cy="28" r="3" fill="#4a0404" stroke="#f3e5ab" stroke-width="0.5"/>
+        <defs>
+            <linearGradient id="oroMarco" x1="0" y1="0" x2="100" y2="100">
+                <stop offset="0%" stop-color="#f3e5ab"/>
+                <stop offset="50%" stop-color="#d4af37"/>
+                <stop offset="100%" stop-color="#9b7a1f"/>
+            </linearGradient>
+        </defs>
+    </svg>
+    <svg class="esquina-marco em-sup-der" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M8 92V22C8 14 14 8 22 8H92" stroke="#d4af37" stroke-width="2"/>
+        <path d="M16 80V26C16 20 20 16 26 16H80" stroke="#f3e5ab" stroke-width="1" stroke-opacity="0.7"/>
+        <circle cx="28" cy="28" r="10" fill="#6b0f1a" stroke="#f3e5ab" stroke-width="0.8"/>
+        <path d="M28 21C32 21 35 24 34 28C33 32 29 34 26 33C22 32 21 28 23 24C24 22 26 21 28 21Z" fill="#9e1b2c" stroke="#d4af37" stroke-width="0.6"/>
+        <circle cx="28" cy="28" r="3" fill="#4a0404" stroke="#f3e5ab" stroke-width="0.5"/>
+    </svg>
+    <svg class="esquina-marco em-inf-izq" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M8 92V22C8 14 14 8 22 8H92" stroke="#d4af37" stroke-width="2"/>
+        <path d="M16 80V26C16 20 20 16 26 16H80" stroke="#f3e5ab" stroke-width="1" stroke-opacity="0.7"/>
+        <circle cx="28" cy="28" r="10" fill="#6b0f1a" stroke="#f3e5ab" stroke-width="0.8"/>
+        <path d="M28 21C32 21 35 24 34 28C33 32 29 34 26 33C22 32 21 28 23 24C24 22 26 21 28 21Z" fill="#9e1b2c" stroke="#d4af37" stroke-width="0.6"/>
+        <circle cx="28" cy="28" r="3" fill="#4a0404" stroke="#f3e5ab" stroke-width="0.5"/>
+    </svg>
+    <svg class="esquina-marco em-inf-der" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M8 92V22C8 14 14 8 22 8H92" stroke="#d4af37" stroke-width="2"/>
+        <path d="M16 80V26C16 20 20 16 26 16H80" stroke="#f3e5ab" stroke-width="1" stroke-opacity="0.7"/>
+        <circle cx="28" cy="28" r="10" fill="#6b0f1a" stroke="#f3e5ab" stroke-width="0.8"/>
+        <path d="M28 21C32 21 35 24 34 28C33 32 29 34 26 33C22 32 21 28 23 24C24 22 26 21 28 21Z" fill="#9e1b2c" stroke="#d4af37" stroke-width="0.6"/>
+        <circle cx="28" cy="28" r="3" fill="#4a0404" stroke="#f3e5ab" stroke-width="0.5"/>
+    </svg>
 
     <!-- PORTADA PRINCIPAL Y REPRODUCTOR -->
     <section class="seccion" data-aos="fade-up">
@@ -63,6 +102,19 @@
         <div class="divisor"><span>◆</span></div>
         <h2 class="titulo-serif">Mis XV Años</h2>
         <h1 class="titulo-cursivo grande">Erika Danae</h1>
+
+        <!-- Guirnalda de rosa central -->
+        <div class="guirnalda-rosa">
+            <svg width="210" height="32" viewBox="0 0 210 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <line x1="8" y1="16" x2="76" y2="16" stroke="#d4af37" stroke-width="1" stroke-opacity="0.75"/>
+                <line x1="134" y1="16" x2="202" y2="16" stroke="#d4af37" stroke-width="1" stroke-opacity="0.75"/>
+                <path d="M62 16C70 8 80 8 86 16C80 24 70 24 62 16Z" fill="#d4af37" fill-opacity="0.35" stroke="#d4af37" stroke-width="0.8"/>
+                <path d="M148 16C140 8 130 8 124 16C130 24 140 24 148 16Z" fill="#d4af37" fill-opacity="0.35" stroke="#d4af37" stroke-width="0.8"/>
+                <circle cx="105" cy="16" r="10" fill="#6b0f1a" stroke="#f3e5ab" stroke-width="0.9"/>
+                <path d="M105 9C109 9 112 12 111 16C110 20 106 22 103 21C99 20 98 16 100 12C101 10 103 9 105 9Z" fill="#9e1b2c" stroke="#d4af37" stroke-width="0.7"/>
+                <circle cx="105" cy="16" r="3" fill="#4a0404" stroke="#f3e5ab" stroke-width="0.6"/>
+            </svg>
+        </div>
 
         <!-- Reproductor visual -->
         <div class="reproductor">
@@ -73,7 +125,6 @@
             <p class="texto-reproductor">Click para escuchar<br>mi canción favorita.</p>
         </div>
 
-
         <!-- Tarjeta con la nueva frase y esquinas florales -->
         <div class="tarjeta-doble tarjeta-floral" data-aos="zoom-in">
             <!-- Esquina floral superior izquierda -->
@@ -81,15 +132,12 @@
                 <path d="M12 108C12 58 28 24 108 12" stroke="#d4af37" stroke-width="1.2" stroke-linecap="round"/>
                 <path d="M22 88C16 74 20 56 32 48" stroke="#f3e5ab" stroke-width="0.9" stroke-opacity="0.7"/>
                 <path d="M46 28C58 22 72 22 84 26" stroke="#f3e5ab" stroke-width="0.9" stroke-opacity="0.7"/>
-                <!-- Hojas doradas -->
                 <path d="M36 44C26 42 22 32 28 26C36 28 40 36 36 44Z" fill="#d4af37" fill-opacity="0.35" stroke="#d4af37" stroke-width="0.9"/>
                 <path d="M56 26C52 16 60 10 68 14C68 22 62 28 56 26Z" fill="#d4af37" fill-opacity="0.3" stroke="#d4af37" stroke-width="0.9"/>
                 <path d="M22 68C12 68 8 58 14 52C22 54 26 62 22 68Z" fill="#d4af37" fill-opacity="0.3" stroke="#d4af37" stroke-width="0.9"/>
-                <!-- Rosa vino estilizada -->
                 <circle cx="34" cy="34" r="11" fill="#6b0f1a" stroke="#d4af37" stroke-width="1.1"/>
                 <path d="M34 26C39 26 42 30 41 35C40 39 36 42 32 41C27 40 25 35 27 31C28 28 31 26 34 26Z" fill="#8b1624" stroke="#f3e5ab" stroke-width="0.7"/>
                 <path d="M34 30C37 30 38 33 37 35C36 37 33 38 31 36C30 34 31 31 34 30Z" fill="#4a0404" stroke="#d4af37" stroke-width="0.6"/>
-                <!-- Capullo pequeño -->
                 <circle cx="52" cy="18" r="5" fill="#7a1220" stroke="#d4af37" stroke-width="0.9"/>
                 <circle cx="18" cy="52" r="5" fill="#7a1220" stroke="#d4af37" stroke-width="0.9"/>
             </svg>
@@ -133,7 +181,6 @@
                 </svg>
             </div>
         </div>
-
     </section>
 
     <!-- 01 / MI FAMILIA -->
