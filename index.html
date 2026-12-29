@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años · Erika Danae</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- Librerías AOS (animaciones al hacer scroll) y Swiper (carrusel táctil) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Destellos dorados flotando en todo el fondo -->
+<canvas id="canvasDestellos" class="canvas-destellos"></canvas>
+
+<!-- Audio de fondo en loop -->
+<audio id="musicaFondo" loop preload="auto">
+    <source src="assets/audio/cancion.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PANTALLA INICIAL: SOBRE / CARTA 3D INTERACTIVA -->
+<div id="pantallaSobre" class="pantalla-sobre">
+    <div class="sobre-contenedor">
+        <p class="sobre-instruccion">Toca el sello para abrir tu invitación</p>
+
+        <div class="sobre" id="sobre">
+            <div class="sobre-fondo"></div>
+            <!-- Tarjeta que sale suavemente de adentro del sobre -->
+            <div class="sobre-tarjeta">
+                <p class="mini-etiqueta">MIS XV AÑOS</p>
+                <p class="mini-nombre">Erika Danae</p>
+                <p class="mini-fecha">30 · 01 · 2027</p>
+            </div>
+            <!-- Pliegues laterales/inferiores -->
+            <div class="sobre-frente"></div>
+            <!-- Solapa superior que se abre en 3D -->
+            <div class="sobre-solapa"></div>
+            <!-- Sello de cera dorado -->
+            <button id="btnSello" class="sello-cera" aria-label="Abrir invitación">
+                <span>ED</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- BOTÓN FLOTANTE DE MÚSICA -->
+<button id="btnMusica" class="btn-musica oculto" aria-label="Pausar o reproducir música">♫</button>
+
+<!-- CONTENIDO PRINCIPAL DE LA INVITACIÓN -->
+<main class="contenedor">
+
+    <!-- PORTADA PRINCIPAL Y REPRODUCTOR -->
+    <section class="seccion" data-aos="fade-up">
+        <p class="fecha-top">30 / 01 / 2027</p>
+        <div class="divisor"><span>◆</span></div>
+        <h2 class="titulo-serif">Mis XV Años</h2>
+        <h1 class="titulo-cursivo grande">Erika Danae</h1>
+
+        <!-- Reproductor visual -->
+        <div class="reproductor">
+            <button id="btnPlayCard" class="btn-play" aria-label="Reproducir o pausar">▶</button>
+            <div class="ondas" id="ondasAudio">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <p class="texto-reproductor">Click para escuchar<br>mi canción favorita.</p>
+        </div>
+
+        <!-- Tarjeta del poema con marco doble -->
+        <div class="tarjeta-doble" data-aos="zoom-in">
+            <div class="divisor"><span>◆</span></div>
+            <p class="poema">
+                Quince estrellas bajaron del cielo,<br>
+                trayéndome en su esplendor,<br>
+                quince capullos de rosas,<br>
+                quince jazmines en flor<br>
+                y un ángel con su dulzura,<br>
+                quince años me concedió.
+            </p>
+        </div>
+    </section>
+
+    <!-- 01 / MI FAMILIA -->
+    <section class="seccion" data-aos="fade-up">
+        <div class="divisor"><span>◆</span></div>
+        <p class="etiqueta-seccion">01 / MI FAMILIA</p>
+        <h2 class="titulo-cursivo mediano">Le damos las gracias a Dios de tener la Bendición de celebrar los 15 años de nuestra hija.</h2>
+        <p class="nombres-padres">Wilbert Meneses Loria<br>Johana Medina</p>
+
+        <h3 class="titulo-cursivo mediano espacio-arriba">Y mis padrinos:</h3>
+        <div class="grid-padrinos">
+            <div class="tarjeta-padrino">
+                <span class="estrella">✦</span>
+                <p>Hector Medina<br>Daniela Perez Reyes</p>
+            </div>
+            <div class="tarjeta-padrino">
+                <span class="estrella">✦</span>
+                <p>Domingo Escamilla Escamilla<br>Laura Meneses Loria</p>
+            </div>
+            <div class="tarjeta-padrino">
+                <span class="estrella">✦</span>
+                <p>Miguel Medina Ake<br>Victoria Puch May</p>
+            </div>
+            <div class="tarjeta-padrino">
+                <span class="estrella">✦</span>
+                <p>María Jesús Medina Ake</p>
+            </div>
+            <div class="tarjeta-padrino padrino-centrado">
+                <span class="estrella">✦</span>
+                <p>Agustina Medina Ake</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 02 / RESERVA LA FECHA -->
+    <section class="seccion" data-aos="fade-up">
+        <div class="divisor"><span>◆</span></div>
+        <p class="etiqueta-seccion">02 / RESERVA LA FECHA</p>
+        <p class="texto-cursivo-suave">Te invito a celebrar el día</p>
+        <h2 class="fecha-destacada">Sábado 30 de Enero de 2027</h2>
+        <h3 class="titulo-cursivo mediano">Faltan</h3>
+
+        <div class="contador">
+            <div class="caja-tiempo"><span id="dias">00</span><small>DÍAS</small></div>
+            <div class="caja-tiempo"><span id="horas">00</span><small>HORAS</small></div>
+            <div class="caja-tiempo"><span id="minutos">00</span><small>MINUTOS</small></div>
+            <div class="caja-tiempo"><span id="segundos">00</span><small>SEGUNDOS</small></div>
+        </div>
+
+        <!-- Enlace directo a Google Calendar -->
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+A%C3%B1os+de+Erika+Danae&dates=20270130T183000/20270131T020000&details=Ceremonia+6:30+pm+en+Nuestra+Se%C3%B1ora+de+Guadalupe.+Recepci%C3%B3n+9:30+pm+en+Sal%C3%B3n+Gran+Jardines." target="_blank" class="btn-outline">
+            📅 Agregar al calendario
+        </a>
+    </section>
+
+    <!-- 03 / LA GALERÍA -->
+    <section class="seccion" data-aos="fade-up">
+        <div class="divisor"><span>◆</span></div>
+        <p class="etiqueta-seccion">03 / LA GALERÍA</p>
+        <h2 class="titulo-cursivo mediano">Mis Momentos</h2>
+        <p class="texto-cursivo-suave">Pequeños recuerdos de una gran historia.</p>
+
+        <div class="swiper mi-carrusel">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="assets/img/foto1.jpg" alt="Erika Danae foto 1"></div>
+                <div class="swiper-slide"><img src="assets/img/foto2.jpg" alt="Erika Danae foto 2"></div>
+                <div class="swiper-slide"><img src="assets/img/foto3.jpg" alt="Erika Danae foto 3"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+        <p class="nota-pequena">DESLIZA O TOCA UNA FOTO PARA AMPLIAR</p>
+    </section>
+
+    <!-- 04 / NUESTRO ENCUENTRO -->
+    <section class="seccion" data-aos="fade-up">
+        <div class="divisor"><span>◆</span></div>
+        <p class="etiqueta-seccion">04 / NUESTRO ENCUENTRO</p>
+        <h2 class="titulo-cursivo mediano">Ceremonia y recepción</h2>
+
+        <div class="tarjeta-doble" data-aos="fade-right">
+            <div class="icono-circulo">⛪</div>
+            <h3 class="titulo-cursivo mediano">Ceremonia</h3>
+            <p class="hora-evento">06:30 pm</p>
+            <p class="nombre-lugar">Nuestra Señora de Guadalupe</p>
+            <a href="https://maps.app.goo.gl/yyPyZZ3dRnDhp3WKA?g_st=iw" target="_blank" class="btn-dorado shimmer">📍 Ver Ubicación</a>
+        </div>
+
+        <div class="tarjeta-doble" data-aos="fade-left">
+            <div class="icono-circulo">🥂</div>
+            <h3 class="titulo-cursivo mediano">Recepción</h3>
+            <p class="hora-evento">09:30 pm</p>
+            <p class="nombre-lugar">Salón de Eventos "Gran Jardines"</p>
+            <a href="https://maps.app.goo.gl/G946eVHUnfMCfEfVA?g_st=iw" target="_blank" class="btn-dorado shimmer">🗺 Cómo Llegar</a>
+        </div>
+    </section>
+
+    <!-- 05 / PARA CERRAR -->
+    <section class="seccion" data-aos="fade-up">
+        <div class="divisor"><span>◆</span></div>
+        <p class="etiqueta-seccion">05 / PARA CERRAR</p>
+
+        <div class="tarjeta-doble">
+            <div class="icono-sobre">✉</div>
+            <h3 class="titulo-cursivo mediano">Lluvia de sobres</h3>
+            <p class="poema">
+                Su presencia es nuestro mejor regalo. Si desean tener un detalle con Erika Danae, en lugar de obsequios materiales, habrá un espacio destinado para una lluvia de sobres en efectivo.
+            </p>
+        </div>
+
+        <p class="texto-cursivo-suave espacio-arriba">Me encantaría saber que me acompañarás...</p>
+        <a href="https://wa.me/529983192596?text=Hola,%20confirmo%20mi%20asistencia%20a%20los%20XV%20a%C3%B1os%20de%20Erika%20Danae." target="_blank" class="btn-dorado shimmer">
+            Confirmar Asistencia →
+        </a>
+
+        <h2 class="titulo-cursivo grande espacio-arriba">¡No Faltes!</h2>
+        <div class="divisor"><span>◆</span></div>
+        <p class="pie-pagina">ERIKA DANAE · 30.01.2027</p>
+    </section>
+
+</main>
+
+<!-- LIGHTBOX DE LA GALERÍA -->
+<div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="cerrarLightbox" class="lightbox-cerrar" aria-label="Cerrar foto">✕</button>
+    <img id="imagenLightbox" class="lightbox-img" src="" alt="Vista ampliada">
+</div>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
