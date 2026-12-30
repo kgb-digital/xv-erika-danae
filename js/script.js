@@ -66,7 +66,7 @@ new Swiper('.mi-carrusel', {
 });
 
 // Cuenta regresiva (30 de Enero de 2027, 6:30 pm)
-const fechaEvento = new Date('2027-01-30T18:30:00').getTime();
+const fechaEvento = new Date('2027-01-30T19:30:00').getTime();
 function actualizarContador() {
     const ahora = new Date().getTime();
     const dif = fechaEvento - ahora;
